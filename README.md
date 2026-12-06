@@ -1,0 +1,2 @@
+# StrukturLinearZz
+by
